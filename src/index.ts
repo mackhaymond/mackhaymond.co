@@ -63,8 +63,8 @@ export default {
   async fetch(req: Request, env: Env): Promise<Response> {
     const url = new URL(req.url);
 
-    if (url.hostname === "www.mackhaymond.co") {
-      url.hostname = "mackhaymond.co";
+    if (url.hostname === "www.mackhaymond.co" || url.hostname === "www.mackhaymond.com") {
+      url.hostname = url.hostname.slice("www.".length);
       return redirect(url.toString(), 301);
     }
     const write = req.method === "POST" && url.pathname === "/api/pins";

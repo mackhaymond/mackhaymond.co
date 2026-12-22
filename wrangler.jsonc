@@ -4,7 +4,9 @@
   "main": "src/index.ts",
   "routes": [
     { "pattern": "mackhaymond.co", "custom_domain": true },
-    { "pattern": "www.mackhaymond.co", "custom_domain": true }
+    { "pattern": "www.mackhaymond.co", "custom_domain": true },
+    { "pattern": "mackhaymond.com", "custom_domain": true },
+    { "pattern": "www.mackhaymond.com", "custom_domain": true }
   ],
   "workers_dev": false,
   "preview_urls": false,
