@@ -49,7 +49,6 @@ export const PUBLIC_CATALOG: Entry[] = [
     name: "mack.link",
     description: "I kept hitting free-tier caps on URL shorteners, so I wrote my own. One Cloudflare Worker and a D1 database.",
     group: "Projects",
-    url: "https://link.mackhaymond.co",
     repo: "https://github.com/mackhaymond/mack.link",
     tags: ["Workers", "D1", "React"],
     featured: true,
