@@ -31,7 +31,7 @@ export const PUBLIC_CATALOG: Entry[] = [
     name: "Sector-Relative Valuation",
     description: "Ridge regressions fit within each GICS sector to estimate a fair P/E for every Russell 1000 stock. Refreshed monthly.",
     group: "Projects",
-    url: "https://valuation.mackhaymond.co",
+    url: "https://valuation.mackhaymond.com",
     repo: "https://github.com/mackhaymond/sector-relative-valuation",
     tags: ["Python", "Workers"],
     featured: true,

@@ -456,7 +456,7 @@ export function renderDash(entries: Entry[], session: Session, nonce: string, pi
     css: DASH_CSS,
     body: `<a class="skip" href="#q">Skip to search</a>
 <header class="top"><div class="wrap">
-  <a href="/?public" title="Public homepage">← mackhaymond.co</a>
+  <a href="/?public" title="Public homepage">← mackhaymond.com</a>
   <a href="/cdn-cgi/access/logout" title="Signed in as ${esc(session.email)}">Log out</a>
 </div></header>
 <main class="wrap" id="main">
@@ -481,7 +481,7 @@ export function renderDash(entries: Entry[], session: Session, nonce: string, pi
 
 export function renderNotFound(): string {
   return page({
-    title: "Not found · mackhaymond.co",
+    title: "Not found · mackhaymond.com",
     pageBg: "var(--bg-100)",
     css: `.nf{min-height:100vh;display:grid;place-content:center;gap:16px;text-align:center}.nf h1{margin:0;font-size:24px;letter-spacing:-.96px}.nf p{margin:0;color:var(--fg-muted)}`,
     body: `<main class="nf"><h1>404</h1><p>Nothing here.</p><p><a class="btn btn-secondary" href="/dash">Launchpad</a></p></main>`,
