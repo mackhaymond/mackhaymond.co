@@ -46,6 +46,14 @@ export const PUBLIC_CATALOG: Entry[] = [
     featured: true,
   },
   {
+    name: "Bruin Alpha Applications",
+    description: "The club's application portal. Applicants apply and follow their status, and officers read and score. The form is edited in Sanity.",
+    group: "Projects",
+    url: "https://apply.bruinalphainvestment.com",
+    repo: "https://github.com/bruinalphainvestment/bai-website",
+    tags: ["Next.js", "Sanity", "Postgres"],
+  },
+  {
     name: "mack.link",
     description: "I kept hitting free-tier caps on URL shorteners, so I wrote my own. One Cloudflare Worker and a D1 database.",
     group: "Projects",
